@@ -1,0 +1,9 @@
+{
+  "name": "Mega Charizard",
+  "description": "A powerful Pokémon with immense strength.",
+  "image": "ipfs://bafybeiapq3nk4ifv34gmfsutolulupigivorvlia6j5hpjldq6bxahq5me/mega-charizard.png",
+  "attributes": [
+    { "trait_type": "Type", "value": "Fire/Flying" },
+    { "trait_type": "Power", "value": 0.03 }
+  ]
+}

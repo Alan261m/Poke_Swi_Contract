@@ -1,0 +1,9 @@
+{
+  "name": "Squid Pokemon",
+  "description": "A legendary Pokémon known for its ink-based attacks.",
+  "image": "ipfs://bafybeiapq3nk4ifv34gmfsutolulupigivorvlia6j5hpjldq6bxahq5me/squid.png",
+  "attributes": [
+    { "trait_type": "Type", "value": "Water" },
+    { "trait_type": "Power", "value": 0.01 }
+  ]
+}

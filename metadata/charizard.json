@@ -1,0 +1,9 @@
+{
+  "name": "Charizard",
+  "description": "A legendary Pokémon known for its fiery breath.",
+  "image": "ipfs://bafybeiapq3nk4ifv34gmfsutolulupigivorvlia6j5hpjldq6bxahq5me/charizard.png",
+  "attributes": [
+    { "trait_type": "Type", "value": "Fire/Flying" },
+    { "trait_type": "Power", "value": 0.02 }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Shield of Night",
+  "description": "A rare shield that absorbs the darkness.",
+  "image": "ipfs://bafybeiapq3nk4ifv34gmfsutolulupigivorvlia6j5hpjldq6bxahq5me/2.png",
+  "attributes": [
+    { "trait_type": "Type", "value": "Shield" },
+    { "trait_type": "Defense", "value": 0.02 }
+  ]
+}

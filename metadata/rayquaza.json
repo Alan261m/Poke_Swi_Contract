@@ -1,0 +1,9 @@
+{
+  "name": "Rayquaza",
+  "description": "A legendary Pokémon known for its speed and agility.",
+  "image": "ipfs://bafybeiapq3nk4ifv34gmfsutolulupigivorvlia6j5hpjldq6bxahq5me/rayquaza.png",
+  "attributes": [
+    { "trait_type": "Type", "value": "Electric/Flying" },
+    { "trait_type": "Power", "value": 0.02 }
+  ]
+}

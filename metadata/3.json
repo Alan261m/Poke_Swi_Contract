@@ -1,0 +1,9 @@
+{
+  "name": "Hunter's Shield",
+  "description": "A legendary weapon forged in the first light.",
+  "image": "ipfs://bafybeiapq3nk4ifv34gmfsutolulupigivorvlia6j5hpjldq6bxahq5me/3.png",
+  "attributes": [
+    { "trait_type": "Type", "value": "Shield" },
+    { "trait_type": "Power", "value": 0.01 }
+  ]
+}

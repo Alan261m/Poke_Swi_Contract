@@ -1,0 +1,9 @@
+{
+  "name": "Arceus",
+  "description": "A legendary Pokémon representing the concept of God.",
+  "image": "ipfs://bafybeiapq3nk4ifv34gmfsutolulupigivorvlia6j5hpjldq6bxahq5me/arceus.png",
+  "attributes": [
+    { "trait_type": "Type", "value": "Extreme rare" },
+    { "trait_type": "Power", "value": 0.01 }
+  ]
+}

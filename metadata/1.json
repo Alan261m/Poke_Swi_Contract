@@ -1,0 +1,9 @@
+{
+  "name": "Sword of Dawn",
+  "description": "A legendary weapon forged in the first light.",
+  "image": "ipfs://bafybeiapq3nk4ifv34gmfsutolulupigivorvlia6j5hpjldq6bxahq5me/1.png",
+  "attributes": [
+    { "trait_type": "Type", "value": "Sword" },
+    { "trait_type": "Power", "value": 0.01 }
+  ]
+}
